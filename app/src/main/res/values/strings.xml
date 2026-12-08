@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Obsidian Prism for Antigravity</string>
+    <string name="xposed_description">将 Obsidian Prism 美化（主题、动效、512K 试管、像素伙伴）与中文汉化无侵入注入至 Android 版 Google Antigravity</string>
+</resources>

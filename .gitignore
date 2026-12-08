@@ -1,0 +1,9 @@
+_upstream/
+.gradle/
+.idea/
+local.properties
+build/
+app/build/
+tools/out/.probe-*.cjs
+*.iml
+.DS_Store

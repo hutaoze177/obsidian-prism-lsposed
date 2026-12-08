@@ -1,0 +1,3 @@
+-keep class io.obsidianprism.antigravity.MainHook { *; }
+-keep class * implements de.robv.android.xposed.IXposedHookLoadPackage { *; }
+-keep class * implements de.robv.android.xposed.IXposedHookZygoteInit { *; }
